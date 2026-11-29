@@ -1,0 +1,56 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    background-color: #101827;
+    color: #f9fafb;
+    font-family: "Inter", system-ui, -apple-system, sans-serif;
+  }
+}
+
+.saas-card {
+  background-color: #172338;
+  border: 1px solid rgba(148, 163, 184, 0.14);
+  border-radius: 0.875rem;
+}
+
+.saas-card-hover {
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.saas-card-hover:hover {
+  border-color: rgba(59, 130, 246, 0.45);
+  box-shadow: 0 8px 24px rgba(15, 23, 42, 0.45);
+}
+
+/* Keep glass-card alias for any legacy references */
+.glass-card {
+  background-color: #172338;
+  border: 1px solid rgba(148, 163, 184, 0.14);
+  border-radius: 0.875rem;
+}
+
+.glass-card-hover {
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.glass-card-hover:hover {
+  border-color: rgba(59, 130, 246, 0.45);
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #101827;
+}
+::-webkit-scrollbar-thumb {
+  background: #283a5a;
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #3b82f6;
+}

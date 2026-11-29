@@ -1,0 +1,740 @@
+[
+  {
+    "role_id": "ai-ml-engineer",
+    "role_name": "AI/ML Engineer",
+    "category": "Artificial Intelligence & ML",
+    "role_description": "Designs, trains, evaluates, and deploys machine learning and LLM-powered systems into reliable production APIs and applications.",
+    "expected_beginner_proficiency": "Strong Python engineering, ML and deep learning fundamentals, API serving, and containerised deployment.",
+    "educational_foundations": [
+      "Linear Algebra & Calculus basics",
+      "Probability & Statistics",
+      "Data Structures & Algorithms",
+      "Software Engineering & REST APIs"
+    ],
+    "tools_and_technologies": ["Python", "PyTorch", "Scikit-learn", "FastAPI", "Docker", "Git", "SQL"],
+    "required_skills": [
+      {"name": "Python", "required_proficiency": 5, "importance": "critical", "weight": 0.24, "why_it_matters": "Backbone of ML frameworks, inference services, and AI orchestration."},
+      {"name": "Machine Learning", "required_proficiency": 4, "importance": "critical", "weight": 0.22, "why_it_matters": "Needed for model selection, evaluation metrics, overfitting prevention, and tuning."},
+      {"name": "Deep Learning", "required_proficiency": 4, "importance": "high", "weight": 0.16, "why_it_matters": "Required to work with neural architectures, embeddings, and PyTorch/TensorFlow."},
+      {"name": "APIs", "required_proficiency": 4, "importance": "high", "weight": 0.14, "why_it_matters": "Models and LLM workflows are shipped to products via FastAPI/REST endpoints."},
+      {"name": "Docker", "required_proficiency": 3, "importance": "medium", "weight": 0.12, "why_it_matters": "Ensures reproducible inference environments across dev and cloud."},
+      {"name": "Git", "required_proficiency": 3, "importance": "medium", "weight": 0.12, "why_it_matters": "Essential for collaborative ML engineering and CI workflows."}
+    ],
+    "preferred_skills": [
+      {"name": "FastAPI", "required_proficiency": 3, "importance": "medium", "weight": 0.08, "why_it_matters": "High-performance Python framework commonly used to serve ML/LLM APIs."},
+      {"name": "SQL", "required_proficiency": 3, "importance": "low", "weight": 0.06, "why_it_matters": "Helps query feature stores and evaluation logs."}
+    ],
+    "typical_entry_level_responsibilities": [
+      "Build reproducible training and evaluation pipelines in Python",
+      "Serve models or LLM workflows behind FastAPI microservices",
+      "Monitor latency, accuracy, and structured outputs in production",
+      "Containerise inference services with Docker"
+    ],
+    "beginner_projects": [
+      {
+        "title": "Document Question Answering System",
+        "description": "Build a clean CLI and FastAPI service that extracts text from PDFs, chunks passages, and answers user questions with source citations.",
+        "difficulty": "Beginner",
+        "technologies": ["Python", "FastAPI", "PyMuPDF"],
+        "required_skills": ["Python", "APIs"],
+        "learning_outcomes": ["Text extraction and chunking", "Prompt design and structured JSON validation", "Serving AI endpoints cleanly"],
+        "implementation_milestones": ["Parse PDF documents", "Implement chunk search", "Expose /ask endpoint with citations", "Add unit tests"]
+      }
+    ],
+    "intermediate_projects": [
+      {
+        "title": "AI Study Assistant",
+        "description": "Create an interactive study assistant that generates adaptive flashcards, topic quizzes, and weak-area summaries from lecture notes.",
+        "difficulty": "Intermediate",
+        "technologies": ["Python", "FastAPI", "React", "Docker"],
+        "required_skills": ["Python", "Machine Learning", "APIs", "Git"],
+        "learning_outcomes": ["Structured LLM outputs", "Evaluation rubrics", "Containerised service deployment"],
+        "implementation_milestones": ["Design Pydantic response schemas", "Build note ingestion pipeline", "Implement quiz scoring", "Dockerise API"]
+      }
+    ],
+    "advanced_projects": [
+      {
+        "title": "End-to-End Model Serving & Drift Monitor",
+        "description": "Train a tabular classifier, wrap inference in FastAPI + Docker, log prediction distributions, and automate evaluation checks.",
+        "difficulty": "Advanced",
+        "technologies": ["Python", "Scikit-learn", "FastAPI", "Docker", "SQL"],
+        "required_skills": ["Python", "Machine Learning", "Deep Learning", "Docker"],
+        "learning_outcomes": ["Production inference packaging", "Data drift telemetry", "Automated model regression tests"],
+        "implementation_milestones": ["Train and serialize pipeline", "Build FastAPI inference server", "Store prediction logs in SQL", "Add drift report script"]
+      }
+    ],
+    "suggested_portfolio_projects": [
+      {"title": "Document Question Answering System", "description": "FastAPI service with PDF chunking, retrieval, structured JSON validation, and citation checks.", "skills_covered": ["Python", "Deep Learning", "APIs", "FastAPI", "Docker"], "difficulty": "Intermediate"},
+      {"title": "AI Study Assistant", "description": "Adaptive flashcard and quiz generator with rubric-based feedback.", "skills_covered": ["Python", "Machine Learning", "APIs", "Git"], "difficulty": "Intermediate"}
+    ],
+    "learning_resources": [
+      {"skill": "Python", "title": "Python Official Tutorial", "provider": "Python.org", "url": "https://docs.python.org/3/tutorial/", "search_query": "Python official tutorial data structures functions", "resource_type": "Official Docs"},
+      {"skill": "Machine Learning", "title": "Kaggle Learn: Intro to Machine Learning", "provider": "Kaggle", "url": "https://www.kaggle.com/learn", "search_query": "Kaggle intro to machine learning", "resource_type": "Interactive Course"},
+      {"skill": "Deep Learning", "title": "PyTorch Official Tutorials", "provider": "PyTorch", "url": "https://pytorch.org/tutorials/", "search_query": "PyTorch official quickstart tutorial", "resource_type": "Official Docs"},
+      {"skill": "APIs", "title": "FastAPI Official Tutorial", "provider": "FastAPI", "url": "https://fastapi.tiangolo.com/tutorial/", "search_query": "FastAPI tutorial user guide", "resource_type": "Official Docs"}
+    ]
+  },
+  {
+    "role_id": "data-scientist",
+    "role_name": "Data Scientist",
+    "category": "Data Science & Analytics",
+    "role_description": "Applies statistical modeling, machine learning, and experimentation to solve predictive and decision-science problems.",
+    "expected_beginner_proficiency": "Strong Python data stack, solid probability & statistics, foundational supervised/unsupervised ML, and clear model evaluation.",
+    "educational_foundations": [
+      "Probability & Statistical Inference",
+      "Multivariable Calculus & Linear Algebra",
+      "Experimental Design (A/B Testing)",
+      "Relational Databases"
+    ],
+    "tools_and_technologies": ["Python", "Pandas", "Scikit-learn", "SQL", "Statistics", "Data Visualization"],
+    "required_skills": [
+      {"name": "Python", "required_proficiency": 5, "importance": "critical", "weight": 0.22, "why_it_matters": "Primary language for data experimentation, feature engineering, and model training."},
+      {"name": "Statistics", "required_proficiency": 5, "importance": "critical", "weight": 0.22, "why_it_matters": "Essential for hypothesis testing, A/B experimentation, and statistical inference."},
+      {"name": "Machine Learning", "required_proficiency": 4, "importance": "critical", "weight": 0.22, "why_it_matters": "Core capability for building classification, regression, clustering, and forecasting models."},
+      {"name": "SQL", "required_proficiency": 4, "importance": "high", "weight": 0.14, "why_it_matters": "Required to assemble training datasets directly from warehouse tables."},
+      {"name": "Pandas", "required_proficiency": 4, "importance": "high", "weight": 0.10, "why_it_matters": "Powers feature preprocessing, joins, and exploratory summaries."},
+      {"name": "Data Visualization", "required_proficiency": 3, "importance": "medium", "weight": 0.10, "why_it_matters": "Communicates model performance, feature importance, and residual diagnostics."}
+    ],
+    "preferred_skills": [
+      {"name": "Scikit-learn", "required_proficiency": 4, "importance": "medium", "weight": 0.08, "why_it_matters": "Standard toolkit for classical ML pipelines and cross-validation."},
+      {"name": "Deep Learning", "required_proficiency": 3, "importance": "low", "weight": 0.06, "why_it_matters": "Useful for NLP, vision, and complex representation tasks."},
+      {"name": "Git", "required_proficiency": 3, "importance": "low", "weight": 0.04, "why_it_matters": "Maintains reproducible experiments and collaboration."}
+    ],
+    "typical_entry_level_responsibilities": [
+      "Formulate business problems into predictive modeling tasks",
+      "Perform feature engineering and validation with Scikit-learn",
+      "Design and analyze controlled A/B experiments",
+      "Present model trade-offs and business impact to stakeholders"
+    ],
+    "beginner_projects": [
+      {
+        "title": "House Price Predictor",
+        "description": "Clean real estate tabular data, engineer location/size features, compare linear and tree-based models, and explain error metrics.",
+        "difficulty": "Beginner",
+        "technologies": ["Python", "Pandas", "Scikit-learn"],
+        "required_skills": ["Python", "Pandas", "Machine Learning"],
+        "learning_outcomes": ["Train/test split & leakage prevention", "RMSE/MAE evaluation", "Feature importance analysis"],
+        "implementation_milestones": ["Exploratory data analysis", "Baseline linear regression", "Random Forest cross-validation", "Document findings"]
+      }
+    ],
+    "intermediate_projects": [
+      {
+        "title": "Customer Churn Prediction System",
+        "description": "Train classification models with class-imbalance handling, ROC-AUC tuning, and business cost-threshold analysis.",
+        "difficulty": "Intermediate",
+        "technologies": ["Python", "Scikit-learn", "SQL", "Statistics"],
+        "required_skills": ["Python", "Machine Learning", "Statistics", "SQL"],
+        "learning_outcomes": ["Precision-recall trade-offs", "SQL cohort feature extraction", "Explainable retention drivers"],
+        "implementation_milestones": ["Extract customer features via SQL", "Handle missing/imbalanced labels", "Compare Logistic & XGBoost/GBM", "Summarize retention ROI"]
+      }
+    ],
+    "advanced_projects": [
+      {
+        "title": "A/B Experimentation & Uplift Framework",
+        "description": "Simulate or analyze multi-variant product experiments with power calculations, confidence intervals, and sequential checks.",
+        "difficulty": "Advanced",
+        "technologies": ["Python", "Statistics", "SQL", "Data Visualization"],
+        "required_skills": ["Statistics", "Python", "SQL", "Data Visualization"],
+        "learning_outcomes": ["Hypothesis testing rigor", "Sample size & MDE estimation", "Executive experiment readout"],
+        "implementation_milestones": ["Build power analysis calculator", "Implement t-test & Mann-Whitney checks", "Visualize confidence intervals", "Publish notebook"]
+      }
+    ],
+    "suggested_portfolio_projects": [
+      {"title": "Customer Churn Prediction System", "description": "Predict subscriber churn with SQL feature extraction, cross-validation, and threshold optimization.", "skills_covered": ["Python", "Machine Learning", "Statistics", "SQL"], "difficulty": "Intermediate"},
+      {"title": "House Price Predictor", "description": "End-to-end tabular regression pipeline with clean feature engineering.", "skills_covered": ["Python", "Pandas", "Scikit-learn"], "difficulty": "Beginner"}
+    ],
+    "learning_resources": [
+      {"skill": "Machine Learning", "title": "Kaggle Learn: Intro & Intermediate Machine Learning", "provider": "Kaggle", "url": "https://www.kaggle.com/learn", "search_query": "Kaggle intro to machine learning scikit-learn", "resource_type": "Interactive Course"},
+      {"skill": "Statistics", "title": "NPTEL Probability and Statistics", "provider": "NPTEL", "url": "https://nptel.ac.in/", "search_query": "NPTEL probability and statistics for data science", "resource_type": "Video Lecture"},
+      {"skill": "Pandas", "title": "Pandas Official User Guide", "provider": "Pandas", "url": "https://pandas.pydata.org/docs/user_guide/", "search_query": "Pandas user guide merge groupby cleaning", "resource_type": "Official Docs"}
+    ]
+  },
+  {
+    "role_id": "data-analyst",
+    "role_name": "Data Analyst",
+    "category": "Data Science & Analytics",
+    "role_description": "Transforms raw datasets into actionable business insights using SQL, Python, spreadsheets, statistics, and BI dashboards.",
+    "expected_beginner_proficiency": "Comfort querying relational databases, cleaning tabular data in Python/Excel, applying descriptive statistics, and building clear stakeholder charts.",
+    "educational_foundations": [
+      "Descriptive & Inferential Statistics",
+      "Relational Algebra & SQL",
+      "Business Metrics & KPI Design",
+      "Spreadsheet Modeling"
+    ],
+    "tools_and_technologies": ["SQL", "Python", "Excel", "Power BI", "Tableau", "Pandas", "Statistics"],
+    "required_skills": [
+      {"name": "SQL", "required_proficiency": 5, "importance": "critical", "weight": 0.24, "why_it_matters": "Daily querying of production databases, joins, aggregations, CTEs, and window functions are the core of analyst work."},
+      {"name": "Python", "required_proficiency": 4, "importance": "critical", "weight": 0.18, "why_it_matters": "Automates data cleaning, transformation, and exploratory data analysis with Pandas and NumPy."},
+      {"name": "Excel", "required_proficiency": 4, "importance": "high", "weight": 0.14, "why_it_matters": "Remains the universal business tool for pivot tables, lookups, quick modeling, and stakeholder reporting."},
+      {"name": "Statistics", "required_proficiency": 4, "importance": "high", "weight": 0.16, "why_it_matters": "Prevents misleading conclusions by grounding A/B tests, variance, distributions, and correlation checks."},
+      {"name": "Power BI", "required_proficiency": 4, "importance": "high", "weight": 0.14, "why_it_matters": "Used to build interactive executive KPI dashboards, DAX measures, and automated reporting."},
+      {"name": "Data Visualization", "required_proficiency": 4, "importance": "high", "weight": 0.14, "why_it_matters": "Translates complex findings into intuitive charts and narratives that drive business decisions."}
+    ],
+    "preferred_skills": [
+      {"name": "Pandas", "required_proficiency": 3, "importance": "medium", "weight": 0.08, "why_it_matters": "Primary Python library for tabular wrangling and cohort analysis."},
+      {"name": "Tableau", "required_proficiency": 3, "importance": "medium", "weight": 0.06, "why_it_matters": "Widely adopted BI alternative to Power BI across analytics teams."},
+      {"name": "Git", "required_proficiency": 2, "importance": "low", "weight": 0.04, "why_it_matters": "Enables version control for SQL scripts and analysis notebooks."}
+    ],
+    "typical_entry_level_responsibilities": [
+      "Write SQL queries to extract and clean product, sales, or operations data",
+      "Build recurring KPI dashboards in Power BI or Tableau",
+      "Conduct exploratory data analysis in Python/Excel to explain metric changes",
+      "Present weekly insights and recommendations to product and business teams"
+    ],
+    "beginner_projects": [
+      {
+        "title": "Data Analysis Dashboard",
+        "description": "Clean messy retail CSV/Excel records with Python/Pandas and build a multi-view KPI dashboard tracking revenue, margin, and category trends.",
+        "difficulty": "Beginner",
+        "technologies": ["Python", "Pandas", "Excel", "Data Visualization"],
+        "required_skills": ["Python", "Excel", "Data Visualization"],
+        "learning_outcomes": ["Missing value & duplicate handling", "KPI aggregation", "Clear chart selection"],
+        "implementation_milestones": ["Profile raw CSV anomalies", "Clean & transform columns", "Compute monthly KPIs", "Export summary charts & insights"]
+      }
+    ],
+    "intermediate_projects": [
+      {
+        "title": "Sales Prediction & Cohort Analytics System",
+        "description": "Analyze 100k+ order rows using SQL CTEs/window functions, forecast seasonal trends, and present cohort retention in Power BI.",
+        "difficulty": "Intermediate",
+        "technologies": ["SQL", "Power BI", "Python", "Statistics"],
+        "required_skills": ["SQL", "Power BI", "Statistics", "Data Visualization"],
+        "learning_outcomes": ["SQL window functions & cohorts", "DAX measures & star schema", "Trend forecasting"],
+        "implementation_milestones": ["Design normalized SQL tables", "Write retention cohort CTEs", "Build Power BI DAX KPIs", "Write executive memo"]
+      }
+    ],
+    "advanced_projects": [
+      {
+        "title": "Automated Executive BI Pipeline",
+        "description": "Combine Python ETL ingestion, PostgreSQL warehouse views, automated data quality checks, and interactive BI reporting.",
+        "difficulty": "Advanced",
+        "technologies": ["SQL", "Python", "Power BI", "Git"],
+        "required_skills": ["SQL", "Python", "Power BI", "Statistics"],
+        "learning_outcomes": ["Automated data validation", "Warehouse view modeling", "Stakeholder storytelling"],
+        "implementation_milestones": ["Create ingestion script", "Add schema assertions", "Build SQL mart views", "Publish dashboard documentation"]
+      }
+    ],
+    "suggested_portfolio_projects": [
+      {"title": "Data Analysis Dashboard", "description": "Clean retail transactions with Pandas and publish interactive KPI visualizations.", "skills_covered": ["Python", "Pandas", "Excel", "Data Visualization"], "difficulty": "Beginner"},
+      {"title": "Sales Prediction & Cohort Analytics System", "description": "SQL CTEs/window functions + Power BI retention dashboard.", "skills_covered": ["SQL", "Power BI", "Statistics", "Data Visualization"], "difficulty": "Intermediate"}
+    ],
+    "learning_resources": [
+      {"skill": "SQL", "title": "PostgreSQL Official Tutorial & SQL Documentation", "provider": "PostgreSQL", "url": "https://www.postgresql.org/docs/current/tutorial.html", "search_query": "PostgreSQL SQL joins window functions tutorial", "resource_type": "Official Docs"},
+      {"skill": "Python", "title": "Kaggle Learn: Python & Pandas", "provider": "Kaggle", "url": "https://www.kaggle.com/learn", "search_query": "Kaggle learn pandas data analysis", "resource_type": "Interactive Course"},
+      {"skill": "Power BI", "title": "Microsoft Learn: Power BI Data Analyst Path", "provider": "Microsoft Learn", "url": "https://learn.microsoft.com/en-us/training/powerplatform/power-bi", "search_query": "Microsoft Learn Power BI DAX dashboard", "resource_type": "Official Docs"},
+      {"skill": "Statistics", "title": "freeCodeCamp Data Analysis with Python", "provider": "freeCodeCamp", "url": "https://www.freecodecamp.org/learn/data-analysis-with-python/", "search_query": "freeCodeCamp data analysis python statistics", "resource_type": "Free Course"}
+    ]
+  },
+  {
+    "role_id": "full-stack-developer",
+    "role_name": "Full Stack Developer",
+    "category": "Web & Mobile Engineering",
+    "role_description": "Builds end-to-end web applications spanning responsive user interfaces, REST APIs, databases, and cloud deployment.",
+    "expected_beginner_proficiency": "Able to ship a working React frontend backed by a REST API, authentication, and persistent database with clean Git workflow.",
+    "educational_foundations": [
+      "Web Architecture & HTTP",
+      "Relational & NoSQL Data Modeling",
+      "Object-Oriented & Functional Programming",
+      "Authentication & Web Security"
+    ],
+    "tools_and_technologies": ["JavaScript", "TypeScript", "React", "Node.js", "SQL", "MongoDB", "Git", "Docker"],
+    "required_skills": [
+      {"name": "JavaScript", "required_proficiency": 5, "importance": "critical", "weight": 0.22, "why_it_matters": "Core language powering browser interactivity and modern full-stack runtimes."},
+      {"name": "React", "required_proficiency": 4, "importance": "critical", "weight": 0.20, "why_it_matters": "Industry-standard component library for modern SaaS frontends."},
+      {"name": "TypeScript", "required_proficiency": 4, "importance": "high", "weight": 0.14, "why_it_matters": "Reduces runtime bugs through typed contracts across UI and API payloads."},
+      {"name": "APIs", "required_proficiency": 4, "importance": "high", "weight": 0.16, "why_it_matters": "Connects client state with backend business logic via RESTful design."},
+      {"name": "SQL", "required_proficiency": 4, "importance": "high", "weight": 0.14, "why_it_matters": "Essential for relational data modeling, indexing, and reliable persistence."},
+      {"name": "Git", "required_proficiency": 4, "importance": "high", "weight": 0.14, "why_it_matters": "Required for branching, pull requests, and team release cycles."}
+    ],
+    "preferred_skills": [
+      {"name": "Node.js", "required_proficiency": 3, "importance": "medium", "weight": 0.08, "why_it_matters": "Common JavaScript runtime for backend services."},
+      {"name": "MongoDB", "required_proficiency": 3, "importance": "medium", "weight": 0.06, "why_it_matters": "Flexible document store widely used in rapid web development."},
+      {"name": "Docker", "required_proficiency": 3, "importance": "low", "weight": 0.05, "why_it_matters": "Simplifies multi-service local development and cloud deploys."}
+    ],
+    "typical_entry_level_responsibilities": [
+      "Implement responsive UI features in React and TypeScript",
+      "Design and integrate REST API endpoints with validation",
+      "Model database schemas and write efficient queries",
+      "Write tests and collaborate via Git pull requests"
+    ],
+    "beginner_projects": [
+      {
+        "title": "Task Management Platform",
+        "description": "Build a Kanban/task workspace with React, JWT login, REST CRUD APIs, filtering, and persistent MongoDB or SQL storage.",
+        "difficulty": "Beginner",
+        "technologies": ["React", "JavaScript", "APIs", "MongoDB", "Git"],
+        "required_skills": ["JavaScript", "React", "APIs", "Git"],
+        "learning_outcomes": ["CRUD REST architecture", "Protected routes & JWT auth", "Responsive state updates"],
+        "implementation_milestones": ["Set up auth endpoints", "Build task board UI", "Persist task status filters", "Deploy frontend & API"]
+      }
+    ],
+    "intermediate_projects": [
+      {
+        "title": "E-Commerce Application",
+        "description": "Full-stack storefront with product catalog search, cart state, checkout validation, order history, and admin inventory management.",
+        "difficulty": "Intermediate",
+        "technologies": ["React", "TypeScript", "Node.js", "SQL", "Git"],
+        "required_skills": ["JavaScript", "React", "TypeScript", "APIs", "SQL"],
+        "learning_outcomes": ["Transactional cart & order modeling", "Role-based access control", "Error & loading state UX"],
+        "implementation_milestones": ["Schema & seed products", "Build catalog & cart context", "Implement order checkout API", "Add integration tests"]
+      }
+    ],
+    "advanced_projects": [
+      {
+        "title": "Real-Time Collaborative SaaS Workspace",
+        "description": "Containerised React + API platform with WebSocket/SSE live updates, background job queue, and automated CI checks.",
+        "difficulty": "Advanced",
+        "technologies": ["React", "TypeScript", "Node.js", "Docker", "SQL"],
+        "required_skills": ["React", "TypeScript", "APIs", "SQL", "Docker"],
+        "learning_outcomes": ["Real-time state synchronization", "Multi-container Docker Compose", "End-to-end testing"],
+        "implementation_milestones": ["Design event stream", "Add optimistic UI updates", "Containerise services", "Configure CI pipeline"]
+      }
+    ],
+    "suggested_portfolio_projects": [
+      {"title": "Task Management Platform", "description": "Authenticated full-stack task board with persistent database and filtering.", "skills_covered": ["React", "JavaScript", "APIs", "MongoDB", "Git"], "difficulty": "Beginner"},
+      {"title": "E-Commerce Application", "description": "Full-stack storefront with inventory schema, cart, and order APIs.", "skills_covered": ["React", "TypeScript", "APIs", "SQL", "Git"], "difficulty": "Intermediate"}
+    ],
+    "learning_resources": [
+      {"skill": "React", "title": "React Official Learn Documentation", "provider": "React", "url": "https://react.dev/learn", "search_query": "React official docs state hooks components", "resource_type": "Official Docs"},
+      {"skill": "JavaScript", "title": "freeCodeCamp Full Stack Curriculum", "provider": "freeCodeCamp", "url": "https://www.freecodecamp.org/learn/", "search_query": "freeCodeCamp full stack javascript react", "resource_type": "Free Course"},
+      {"skill": "HTML/CSS", "title": "MDN Web Docs: Learn Web Development", "provider": "MDN", "url": "https://developer.mozilla.org/en-US/docs/Learn", "search_query": "MDN JavaScript async fetch REST API", "resource_type": "Official Docs"}
+    ]
+  },
+  {
+    "role_id": "backend-developer",
+    "role_name": "Backend Developer",
+    "category": "Web & Mobile Engineering",
+    "role_description": "Architects reliable server-side APIs, data models, authentication flows, caching, and scalable service integrations.",
+    "expected_beginner_proficiency": "Solid server-side language mastery, REST API design, relational/NoSQL databases, testing, and container basics.",
+    "educational_foundations": [
+      "Operating Systems & Concurrency",
+      "Database Internals & Indexing",
+      "RESTful API & Auth Standards",
+      "Automated Testing & Logging"
+    ],
+    "tools_and_technologies": ["Python", "FastAPI", "SQL", "MongoDB", "Docker", "Git", "Linux"],
+    "required_skills": [
+      {"name": "APIs", "required_proficiency": 5, "importance": "critical", "weight": 0.24, "why_it_matters": "Core deliverable of backend engineering: secure, validated, well-documented endpoints."},
+      {"name": "SQL", "required_proficiency": 5, "importance": "critical", "weight": 0.22, "why_it_matters": "Schema normalization, transactions, and query optimization protect data integrity."},
+      {"name": "Python", "required_proficiency": 4, "importance": "high", "weight": 0.18, "why_it_matters": "Widely used with FastAPI/Django for clean, maintainable backend services."},
+      {"name": "Docker", "required_proficiency": 3, "importance": "medium", "weight": 0.12, "why_it_matters": "Packages services and databases consistently across environments."},
+      {"name": "Git", "required_proficiency": 4, "importance": "high", "weight": 0.12, "why_it_matters": "Supports clean commit history, code review, and CI pipelines."},
+      {"name": "Linux", "required_proficiency": 3, "importance": "medium", "weight": 0.12, "why_it_matters": "Most backend workloads run on Linux containers and VMs."}
+    ],
+    "preferred_skills": [
+      {"name": "FastAPI", "required_proficiency": 4, "importance": "medium", "weight": 0.08, "why_it_matters": "Typed async Python API framework with automatic OpenAPI schemas."},
+      {"name": "MongoDB", "required_proficiency": 3, "importance": "medium", "weight": 0.06, "why_it_matters": "Valuable for semi-structured document workloads."}
+    ],
+    "typical_entry_level_responsibilities": [
+      "Develop validated REST endpoints and background jobs",
+      "Design database tables, indexes, and migrations",
+      "Write automated integration tests and handle error logging",
+      "Containerise services for staging and production"
+    ],
+    "beginner_projects": [
+      {
+        "title": "Expense Tracker REST API",
+        "description": "Build an authenticated Python/FastAPI service with category budgets, monthly aggregation queries, and pytest coverage.",
+        "difficulty": "Beginner",
+        "technologies": ["Python", "FastAPI", "SQL", "Git"],
+        "required_skills": ["Python", "APIs", "SQL"],
+        "learning_outcomes": ["JWT auth & password hashing", "Pydantic request validation", "SQL aggregation endpoints"],
+        "implementation_milestones": ["Design user & expense schema", "Implement JWT auth", "Add summary endpoints", "Write pytest suite"]
+      }
+    ],
+    "intermediate_projects": [
+      {
+        "title": "Student Management & Rate-Limited API",
+        "description": "FastAPI + database backend with role permissions, pagination, rate limiting, and Docker Compose orchestration.",
+        "difficulty": "Intermediate",
+        "technologies": ["Python", "FastAPI", "MongoDB", "Docker"],
+        "required_skills": ["APIs", "Python", "SQL", "Docker"],
+        "learning_outcomes": ["API rate limiting & middleware", "Database indexing", "Containerised deployment"],
+        "implementation_milestones": ["Create indexed models", "Add rate-limiting middleware", "Configure Docker Compose", "Document OpenAPI endpoints"]
+      }
+    ],
+    "advanced_projects": [
+      {
+        "title": "Async Webhook & Job Processing Engine",
+        "description": "Distributed backend handling idempotent webhooks, retries with exponential backoff, structured telemetry, and health probes.",
+        "difficulty": "Advanced",
+        "technologies": ["Python", "FastAPI", "Docker", "Linux", "SQL"],
+        "required_skills": ["APIs", "Python", "Docker", "Linux"],
+        "learning_outcomes": ["Idempotency keys", "Retry/backoff reliability", "Structured observability"],
+        "implementation_milestones": ["Implement signature verification", "Build retry queue worker", "Add health/metrics routes", "Load test endpoints"]
+      }
+    ],
+    "suggested_portfolio_projects": [
+      {"title": "Student Management & Rate-Limited API", "description": "FastAPI + database backend with auth, validation, rate limiting, and Docker setup.", "skills_covered": ["Python", "APIs", "SQL", "Docker", "FastAPI"], "difficulty": "Intermediate"},
+      {"title": "Expense Tracker REST API", "description": "Clean CRUD & analytics REST backend with pytest coverage.", "skills_covered": ["Python", "FastAPI", "SQL"], "difficulty": "Beginner"}
+    ],
+    "learning_resources": [
+      {"skill": "APIs", "title": "FastAPI Documentation", "provider": "FastAPI", "url": "https://fastapi.tiangolo.com/", "search_query": "FastAPI REST API pydantic validation tutorial", "resource_type": "Official Docs"},
+      {"skill": "SQL", "title": "PostgreSQL Documentation", "provider": "PostgreSQL", "url": "https://www.postgresql.org/docs/", "search_query": "PostgreSQL indexing transactions schema design", "resource_type": "Official Docs"},
+      {"skill": "Docker", "title": "Docker Get Started", "provider": "Docker", "url": "https://docs.docker.com/get-started/", "search_query": "Docker Python backend container tutorial", "resource_type": "Official Docs"}
+    ]
+  },
+  {
+    "role_id": "frontend-developer",
+    "role_name": "Frontend Developer",
+    "category": "Web & Mobile Engineering",
+    "role_description": "Crafts fast, accessible, responsive web interfaces using HTML, CSS, JavaScript, TypeScript, and modern component frameworks.",
+    "expected_beginner_proficiency": "Strong DOM/CSS fundamentals, React state & routing mastery, TypeScript typing, and clean API integration.",
+    "educational_foundations": [
+      "HTML5 Semantics & Web Accessibility (WCAG)",
+      "Responsive CSS Layouts (Grid & Flexbox)",
+      "Browser Event Loop & Async JS",
+      "UI State & Performance Profiling"
+    ],
+    "tools_and_technologies": ["HTML/CSS", "JavaScript", "TypeScript", "React", "Tailwind CSS", "Git"],
+    "required_skills": [
+      {"name": "JavaScript", "required_proficiency": 5, "importance": "critical", "weight": 0.24, "why_it_matters": "Underpins all browser logic, async state, and framework mechanics."},
+      {"name": "React", "required_proficiency": 5, "importance": "critical", "weight": 0.24, "why_it_matters": "Primary library for building modular, interactive UI architectures."},
+      {"name": "HTML/CSS", "required_proficiency": 5, "importance": "critical", "weight": 0.20, "why_it_matters": "Governs semantic accessibility, responsive grids, flexbox, and visual polish."},
+      {"name": "TypeScript", "required_proficiency": 4, "importance": "high", "weight": 0.14, "why_it_matters": "Prevents prop/state mismatches across growing frontend codebases."},
+      {"name": "APIs", "required_proficiency": 3, "importance": "medium", "weight": 0.09, "why_it_matters": "Frontends must gracefully handle loading, error, and caching states from APIs."},
+      {"name": "Git", "required_proficiency": 3, "importance": "medium", "weight": 0.09, "why_it_matters": "Essential for collaborative code reviews and deployments."}
+    ],
+    "preferred_skills": [
+      {"name": "Tailwind CSS", "required_proficiency": 4, "importance": "medium", "weight": 0.08, "why_it_matters": "Accelerates consistent, responsive UI styling."}
+    ],
+    "typical_entry_level_responsibilities": [
+      "Convert designs into responsive, accessible React components",
+      "Integrate REST endpoints with skeleton loading and error handling",
+      "Optimize Core Web Vitals and bundle performance",
+      "Maintain design system consistency across pages"
+    ],
+    "beginner_projects": [
+      {
+        "title": "Accessible Component Library & Portfolio",
+        "description": "Build reusable modals, tabs, toast notifications, and validated forms with keyboard navigation and ARIA support.",
+        "difficulty": "Beginner",
+        "technologies": ["HTML/CSS", "JavaScript", "React", "Tailwind CSS"],
+        "required_skills": ["HTML/CSS", "JavaScript", "React"],
+        "learning_outcomes": ["Keyboard focus trapping", "Responsive CSS Grid", "Reusable component APIs"],
+        "implementation_milestones": ["Design color & type tokens", "Build accessible dialog/tabs", "Add form validation", "Audit with Lighthouse"]
+      }
+    ],
+    "intermediate_projects": [
+      {
+        "title": "Interactive SaaS Analytics Workspace",
+        "description": "Responsive dashboard with custom charts, keyboard navigation, multi-step forms, and optimistic API updates.",
+        "difficulty": "Intermediate",
+        "technologies": ["React", "TypeScript", "Tailwind CSS", "APIs"],
+        "required_skills": ["React", "TypeScript", "HTML/CSS", "APIs"],
+        "learning_outcomes": ["Typed API hooks", "Interactive data visualization", "Skeleton & empty state patterns"],
+        "implementation_milestones": ["Build layout & collapsible sidebar", "Integrate Recharts dashboards", "Add React Hook Form + Zod", "Verify mobile breakpoints"]
+      }
+    ],
+    "advanced_projects": [
+      {
+        "title": "Offline-Capable Design & Workflow Canvas",
+        "description": "High-performance React + TypeScript app featuring undo/redo state history, virtualized lists, and automated UI testing.",
+        "difficulty": "Advanced",
+        "technologies": ["React", "TypeScript", "HTML/CSS", "Git"],
+        "required_skills": ["React", "TypeScript", "JavaScript"],
+        "learning_outcomes": ["Render performance profiling", "Complex reducer state", "Automated component tests"],
+        "implementation_milestones": ["Design immutable state history", "Implement virtualized rendering", "Add keyboard shortcuts", "Write component tests"]
+      }
+    ],
+    "suggested_portfolio_projects": [
+      {"title": "Interactive SaaS Analytics Workspace", "description": "Responsive React + TypeScript dashboard with charts and accessible forms.", "skills_covered": ["React", "TypeScript", "HTML/CSS", "Tailwind CSS", "APIs"], "difficulty": "Intermediate"},
+      {"title": "Accessible Component Library & Portfolio", "description": "Reusable WCAG-friendly UI primitives built with React & Tailwind.", "skills_covered": ["HTML/CSS", "JavaScript", "React"], "difficulty": "Beginner"}
+    ],
+    "learning_resources": [
+      {"skill": "HTML/CSS", "title": "MDN Web Docs: Learn Web Development", "provider": "MDN", "url": "https://developer.mozilla.org/en-US/docs/Learn", "search_query": "MDN responsive CSS flexbox grid accessibility", "resource_type": "Official Docs"},
+      {"skill": "React", "title": "React Official Docs", "provider": "React", "url": "https://react.dev/learn", "search_query": "React hooks state management official guide", "resource_type": "Official Docs"}
+    ]
+  },
+  {
+    "role_id": "cybersecurity-analyst",
+    "role_name": "Cybersecurity Analyst",
+    "category": "Security & Cloud Infrastructure",
+    "role_description": "Monitors security telemetry, assesses vulnerabilities, hardens systems, and investigates incidents across networks and applications.",
+    "expected_beginner_proficiency": "Solid networking & Linux fundamentals, OWASP web security concepts, log analysis, and Python scripting for triage.",
+    "educational_foundations": [
+      "Computer Networks & OSI/TCP-IP",
+      "Operating Systems & Linux Security",
+      "Cryptography & Identity Fundamentals",
+      "Web Application Security (OWASP)"
+    ],
+    "tools_and_technologies": ["Networking", "Linux", "Cybersecurity", "Python", "SQL", "Git"],
+    "required_skills": [
+      {"name": "Networking", "required_proficiency": 5, "importance": "critical", "weight": 0.24, "why_it_matters": "Understanding TCP/IP, DNS, HTTP, TLS, and firewalls is mandatory for threat detection."},
+      {"name": "Cybersecurity", "required_proficiency": 5, "importance": "critical", "weight": 0.24, "why_it_matters": "Covers OWASP Top 10, IAM, threat modeling, and SOC incident triage."},
+      {"name": "Linux", "required_proficiency": 4, "importance": "high", "weight": 0.20, "why_it_matters": "Security tooling, log inspection, and server hardening happen on Linux."},
+      {"name": "Python", "required_proficiency": 3, "importance": "medium", "weight": 0.14, "why_it_matters": "Automates log parsing, IOC enrichment, and security checks."},
+      {"name": "SQL", "required_proficiency": 3, "importance": "medium", "weight": 0.10, "why_it_matters": "Used in SIEM queries and understanding SQL injection prevention."},
+      {"name": "Git", "required_proficiency": 2, "importance": "low", "weight": 0.08, "why_it_matters": "Tracks detection rules and automation playbooks."}
+    ],
+    "preferred_skills": [
+      {"name": "Cloud", "required_proficiency": 3, "importance": "medium", "weight": 0.08, "why_it_matters": "Modern workloads require cloud IAM and VPC security knowledge."}
+    ],
+    "typical_entry_level_responsibilities": [
+      "Triage SIEM alerts and analyze suspicious network/auth logs",
+      "Perform vulnerability scans and verify remediation",
+      "Audit web applications against OWASP Top 10 risks",
+      "Document incident timelines and hardening playbooks"
+    ],
+    "beginner_projects": [
+      {
+        "title": "Log Analysis Tool",
+        "description": "Write a Python CLI parser for Linux auth.log and Nginx access logs that flags brute-force bursts, suspicious IPs, and HTTP errors.",
+        "difficulty": "Beginner",
+        "technologies": ["Python", "Linux", "Cybersecurity"],
+        "required_skills": ["Linux", "Python", "Cybersecurity"],
+        "learning_outcomes": ["Log pattern parsing", "Brute-force threshold detection", "Structured triage reporting"],
+        "implementation_milestones": ["Parse SSH/HTTP log formats", "Detect failed-login spikes", "Export JSON/CSV alert summary", "Add sample test logs"]
+      }
+    ],
+    "intermediate_projects": [
+      {
+        "title": "Network Monitoring Dashboard",
+        "description": "Build a packet/flow telemetry dashboard visualizing active ports, protocol distribution, and anomaly alerts.",
+        "difficulty": "Intermediate",
+        "technologies": ["Networking", "Python", "Linux", "Cybersecurity"],
+        "required_skills": ["Networking", "Cybersecurity", "Linux", "Python"],
+        "learning_outcomes": ["TCP/UDP & DNS inspection", "Anomaly rule alerting", "SOC dashboard design"],
+        "implementation_milestones": ["Collect interface/flow stats", "Flag unusual port activity", "Serve metrics dashboard", "Document defensive findings"]
+      }
+    ],
+    "advanced_projects": [
+      {
+        "title": "OWASP Top 10 Security Audit & Remediation Lab",
+        "description": "Conduct a documented security review on an intentionally vulnerable sample web app, demonstrating patches and regression tests.",
+        "difficulty": "Advanced",
+        "technologies": ["Cybersecurity", "SQL", "Python", "Git"],
+        "required_skills": ["Cybersecurity", "Networking", "SQL", "Python"],
+        "learning_outcomes": ["Threat modeling", "Input validation & auth hardening", "Security regression testing"],
+        "implementation_milestones": ["Map attack surface", "Verify auth & SQLi controls", "Patch vulnerabilities", "Publish remediation report"]
+      }
+    ],
+    "suggested_portfolio_projects": [
+      {"title": "Log Analysis Tool", "description": "Python auth/web log parser detecting brute-force and scanning patterns.", "skills_covered": ["Cybersecurity", "Linux", "Python"], "difficulty": "Beginner"},
+      {"title": "Network Monitoring Dashboard", "description": "Real-time network telemetry & anomaly triage dashboard.", "skills_covered": ["Networking", "Cybersecurity", "Linux", "Python"], "difficulty": "Intermediate"}
+    ],
+    "learning_resources": [
+      {"skill": "Cybersecurity", "title": "OWASP Top 10 Official Guide", "provider": "OWASP", "url": "https://owasp.org/www-project-top-ten/", "search_query": "OWASP Top 10 web application security fundamentals", "resource_type": "Official Docs"},
+      {"skill": "Cybersecurity", "title": "freeCodeCamp Information Security Curriculum", "provider": "freeCodeCamp", "url": "https://www.freecodecamp.org/learn/information-security/", "search_query": "freeCodeCamp information security networking linux", "resource_type": "Free Course"}
+    ]
+  },
+  {
+    "role_id": "cloud-engineer",
+    "role_name": "Cloud Engineer",
+    "category": "Security & Cloud Infrastructure",
+    "role_description": "Designs, provisions, secures, and optimizes cloud compute, networking, storage, and IAM architectures across AWS, Azure, or GCP.",
+    "expected_beginner_proficiency": "Strong Linux & networking fundamentals, cloud core services (IAM, VPC, compute, object storage), Infrastructure-as-Code basics, and container familiarity.",
+    "educational_foundations": [
+      "Cloud Architecture & Shared Responsibility",
+      "Virtual Networking (VPC, Subnets, DNS)",
+      "Linux Administration & Shell Scripting",
+      "Identity & Access Management (IAM)"
+    ],
+    "tools_and_technologies": ["Cloud", "Linux", "Networking", "Docker", "Terraform", "Git", "Python"],
+    "required_skills": [
+      {"name": "Cloud", "required_proficiency": 5, "importance": "critical", "weight": 0.28, "why_it_matters": "Core mastery of IAM, compute, storage, serverless, and cost controls on AWS/Azure/GCP."},
+      {"name": "Linux", "required_proficiency": 4, "importance": "critical", "weight": 0.20, "why_it_matters": "Underlies cloud virtual machines, troubleshooting, and automation scripts."},
+      {"name": "Networking", "required_proficiency": 4, "importance": "high", "weight": 0.18, "why_it_matters": "Required for VPCs, security groups, load balancers, TLS, and DNS routing."},
+      {"name": "Docker", "required_proficiency": 3, "importance": "high", "weight": 0.14, "why_it_matters": "Used to package workloads for managed container services."},
+      {"name": "Python", "required_proficiency": 3, "importance": "medium", "weight": 0.10, "why_it_matters": "Automates cloud SDK tasks, billing alerts, and serverless handlers."},
+      {"name": "Git", "required_proficiency": 3, "importance": "medium", "weight": 0.10, "why_it_matters": "Tracks Infrastructure-as-Code templates and reviewable changes."}
+    ],
+    "preferred_skills": [
+      {"name": "Terraform", "required_proficiency": 3, "importance": "medium", "weight": 0.08, "why_it_matters": "Declarative Infrastructure-as-Code standard across multi-cloud teams."},
+      {"name": "CI/CD", "required_proficiency": 3, "importance": "low", "weight": 0.06, "why_it_matters": "Automates IaC validation and cloud deployments."}
+    ],
+    "typical_entry_level_responsibilities": [
+      "Configure least-privilege IAM roles, VPC subnets, and security groups",
+      "Deploy scalable web services and managed databases in the cloud",
+      "Write Terraform or cloud CLI scripts for repeatable environments",
+      "Monitor cloud costs, uptime metrics, and backup policies"
+    ],
+    "beginner_projects": [
+      {
+        "title": "Serverless Static & API Cloud Hosting Architecture",
+        "description": "Host a static frontend behind CDN/HTTPS with a serverless backend API, least-privilege IAM policy, and budget alert.",
+        "difficulty": "Beginner",
+        "technologies": ["Cloud", "Networking", "Git"],
+        "required_skills": ["Cloud", "Networking"],
+        "learning_outcomes": ["IAM least-privilege design", "DNS & HTTPS routing", "Cloud cost budgeting"],
+        "implementation_milestones": ["Configure storage bucket & CDN", "Deploy serverless API", "Lock down IAM permissions", "Document architecture diagram"]
+      }
+    ],
+    "intermediate_projects": [
+      {
+        "title": "Terraform VPC & Container Deployment",
+        "description": "Provision public/private subnets, load balancer, and containerised web app using modular Terraform definitions.",
+        "difficulty": "Intermediate",
+        "technologies": ["Cloud", "Terraform", "Docker", "Networking", "Linux"],
+        "required_skills": ["Cloud", "Networking", "Docker", "Linux"],
+        "learning_outcomes": ["Infrastructure as Code", "Network segmentation", "Zero-manual-click provisioning"],
+        "implementation_milestones": ["Write VPC Terraform module", "Define security groups", "Deploy container service", "Verify teardown & repeatability"]
+      }
+    ],
+    "advanced_projects": [
+      {
+        "title": "Multi-AZ High-Availability Cloud Platform",
+        "description": "Architect an auto-scaling multi-zone app with centralized logging, automated backup snapshots, and failover drills.",
+        "difficulty": "Advanced",
+        "technologies": ["Cloud", "Terraform", "Linux", "Python", "Docker"],
+        "required_skills": ["Cloud", "Networking", "Linux", "Docker", "Python"],
+        "learning_outcomes": ["High availability patterns", "Observability & alerting", "Disaster recovery testing"],
+        "implementation_milestones": ["Deploy multi-AZ load balancing", "Configure health-check alarms", "Automate snapshot script", "Document SLA & recovery plan"]
+      }
+    ],
+    "suggested_portfolio_projects": [
+      {"title": "Terraform VPC & Container Deployment", "description": "Modular IaC provisioning of subnets, load balancer, and container app.", "skills_covered": ["Cloud", "Networking", "Docker", "Linux"], "difficulty": "Intermediate"},
+      {"title": "Serverless Static & API Cloud Hosting Architecture", "description": "HTTPS CDN + serverless API with least-privilege IAM.", "skills_covered": ["Cloud", "Networking", "Git"], "difficulty": "Beginner"}
+    ],
+    "learning_resources": [
+      {"skill": "Cloud", "title": "Microsoft Learn Cloud Fundamentals", "provider": "Microsoft Learn", "url": "https://learn.microsoft.com/en-us/training/azure/", "search_query": "cloud architecture fundamentals IAM VPC networking", "resource_type": "Official Docs"},
+      {"skill": "Cloud", "title": "Google Cloud Skills Boost", "provider": "Google Cloud", "url": "https://www.cloudskillsboost.google/", "search_query": "Google Cloud engineering infrastructure labs", "resource_type": "Interactive Labs"}
+    ]
+  },
+  {
+    "role_id": "devops-engineer",
+    "role_name": "DevOps Engineer",
+    "category": "Security & Cloud Infrastructure",
+    "role_description": "Automates CI/CD pipelines, container orchestration, release engineering, and system reliability between development and operations.",
+    "expected_beginner_proficiency": "Strong Linux & Git fluency, Docker multi-stage builds, automated CI/CD pipelines, scripting, and observability basics.",
+    "educational_foundations": [
+      "Linux Systems & Process Management",
+      "Version Control & Git Workflows",
+      "Containerization & Virtualization",
+      "Continuous Integration & Delivery"
+    ],
+    "tools_and_technologies": ["Docker", "CI/CD", "Linux", "Git", "Cloud", "Kubernetes", "Python"],
+    "required_skills": [
+      {"name": "Docker", "required_proficiency": 5, "importance": "critical", "weight": 0.24, "why_it_matters": "Standard packaging layer for reproducible builds and deployments."},
+      {"name": "CI/CD", "required_proficiency": 5, "importance": "critical", "weight": 0.22, "why_it_matters": "Automates testing, security scanning, image builds, and zero-downtime releases."},
+      {"name": "Linux", "required_proficiency": 4, "importance": "critical", "weight": 0.20, "why_it_matters": "Foundation for shell scripting, systemd, permissions, and container hosts."},
+      {"name": "Git", "required_proficiency": 4, "importance": "high", "weight": 0.14, "why_it_matters": "Powers GitOps workflows, trunk-based development, and CI triggers."},
+      {"name": "Cloud", "required_proficiency": 4, "importance": "high", "weight": 0.12, "why_it_matters": "Deployment targets rely on cloud registries, secrets managers, and compute."},
+      {"name": "Python", "required_proficiency": 3, "importance": "medium", "weight": 0.08, "why_it_matters": "Used for release automation, health checks, and CLI tooling."}
+    ],
+    "preferred_skills": [
+      {"name": "Kubernetes", "required_proficiency": 3, "importance": "medium", "weight": 0.08, "why_it_matters": "Widely adopted for scaling containerised microservices."},
+      {"name": "Networking", "required_proficiency": 3, "importance": "low", "weight": 0.06, "why_it_matters": "Helps debug reverse proxies, DNS, and ingress routing."}
+    ],
+    "typical_entry_level_responsibilities": [
+      "Write optimized Dockerfiles and Docker Compose setups",
+      "Automate lint, test, and deploy workflows with GitHub Actions",
+      "Manage environment secrets, artifact registries, and staging rollouts",
+      "Monitor service health, logs, and error rates after deployments"
+    ],
+    "beginner_projects": [
+      {
+        "title": "Dockerised App with Automated GitHub Actions CI",
+        "description": "Containerise a web API + database with multi-stage Docker builds and automate pytest + lint checks on every pull request.",
+        "difficulty": "Beginner",
+        "technologies": ["Docker", "CI/CD", "Git", "Linux"],
+        "required_skills": ["Docker", "CI/CD", "Git", "Linux"],
+        "learning_outcomes": ["Multi-stage Dockerfile optimization", "GitHub Actions YAML workflows", "Automated PR quality gates"],
+        "implementation_milestones": ["Write multi-stage Dockerfile", "Add Docker Compose local stack", "Create CI test workflow", "Add image build cache"]
+      }
+    ],
+    "intermediate_projects": [
+      {
+        "title": "Zero-Downtime Blue/Green Release Pipeline",
+        "description": "Build a staging-to-production deployment pipeline with health checks, rollback triggers, and reverse-proxy routing.",
+        "difficulty": "Intermediate",
+        "technologies": ["Docker", "CI/CD", "Linux", "Cloud", "Python"],
+        "required_skills": ["Docker", "CI/CD", "Linux", "Cloud"],
+        "learning_outcomes": ["Health-check gated rollouts", "Automated rollback strategy", "Secret management"],
+        "implementation_milestones": ["Configure Nginx reverse proxy", "Build health verification script", "Automate deploy workflow", "Test rollback drill"]
+      }
+    ],
+    "advanced_projects": [
+      {
+        "title": "Kubernetes GitOps & Observability Stack",
+        "description": "Deploy a multi-service app onto Kubernetes with liveness/readiness probes, rolling updates, and Prometheus-style metrics.",
+        "difficulty": "Advanced",
+        "technologies": ["Kubernetes", "Docker", "CI/CD", "Cloud", "Linux"],
+        "required_skills": ["Docker", "CI/CD", "Cloud", "Linux"],
+        "learning_outcomes": ["Declarative K8s manifests", "Readiness probes & resource limits", "Service telemetry"],
+        "implementation_milestones": ["Write Deployment & Service YAMLs", "Configure HPA & probes", "Automate image tag updates", "Document incident runbook"]
+      }
+    ],
+    "suggested_portfolio_projects": [
+      {"title": "Dockerised App with Automated GitHub Actions CI", "description": "Multi-stage Docker + Compose + automated GitHub Actions PR pipeline.", "skills_covered": ["Docker", "CI/CD", "Linux", "Git"], "difficulty": "Beginner"},
+      {"title": "Zero-Downtime Blue/Green Release Pipeline", "description": "Health-gated release automation with reverse proxy and rollback.", "skills_covered": ["Docker", "CI/CD", "Linux", "Cloud"], "difficulty": "Intermediate"}
+    ],
+    "learning_resources": [
+      {"skill": "Docker", "title": "Docker Official Get Started Guide", "provider": "Docker", "url": "https://docs.docker.com/get-started/", "search_query": "Docker multi-stage build compose tutorial", "resource_type": "Official Docs"},
+      {"skill": "CI/CD", "title": "GitHub Actions Official Docs", "provider": "GitHub", "url": "https://github.com/features/actions", "search_query": "GitHub Actions CI CD Docker workflow guide", "resource_type": "Official Docs"}
+    ]
+  },
+  {
+    "role_id": "mobile-app-developer",
+    "role_name": "Mobile App Developer",
+    "category": "Web & Mobile Engineering",
+    "role_description": "Builds smooth, responsive iOS and Android applications using cross-platform or native frameworks, local storage, and REST APIs.",
+    "expected_beginner_proficiency": "Comfort building multi-screen mobile UIs, managing navigation and async API state, handling offline persistence, and debugging mobile layouts.",
+    "educational_foundations": [
+      "Mobile UI/UX & Navigation Patterns",
+      "Object-Oriented & Reactive State Management",
+      "REST API Integration & Offline Caching",
+      "App Lifecycle & Performance Profiling"
+    ],
+    "tools_and_technologies": ["React Native", "Flutter", "JavaScript", "TypeScript", "APIs", "Git", "SQL"],
+    "required_skills": [
+      {"name": "React Native", "required_proficiency": 4, "importance": "critical", "weight": 0.24, "why_it_matters": "Enables shipping cross-platform iOS and Android apps from a unified codebase."},
+      {"name": "JavaScript", "required_proficiency": 4, "importance": "critical", "weight": 0.20, "why_it_matters": "Core language behind React Native and async mobile app logic."},
+      {"name": "APIs", "required_proficiency": 4, "importance": "high", "weight": 0.18, "why_it_matters": "Mobile apps rely on authenticated REST endpoints, pagination, and retry handling."},
+      {"name": "TypeScript", "required_proficiency": 4, "importance": "high", "weight": 0.14, "why_it_matters": "Keeps screen navigation params and API models type-safe."},
+      {"name": "Git", "required_proficiency": 3, "importance": "medium", "weight": 0.12, "why_it_matters": "Essential for managing feature branches and mobile release builds."},
+      {"name": "SQL", "required_proficiency": 3, "importance": "medium", "weight": 0.12, "why_it_matters": "Powers local SQLite caching and backend data querying."}
+    ],
+    "preferred_skills": [
+      {"name": "Flutter", "required_proficiency": 3, "importance": "medium", "weight": 0.08, "why_it_matters": "Popular cross-platform toolkit alongside React Native."},
+      {"name": "React", "required_proficiency": 4, "importance": "medium", "weight": 0.06, "why_it_matters": "Shares component and hook patterns directly with React Native."}
+    ],
+    "typical_entry_level_responsibilities": [
+      "Build responsive multi-screen mobile flows and bottom-tab navigation",
+      "Integrate REST APIs with loading skeletons, pull-to-refresh, and offline fallbacks",
+      "Manage authentication tokens securely on device",
+      "Test layouts across varied screen sizes and OS versions"
+    ],
+    "beginner_projects": [
+      {
+        "title": "Campus Habit & Study Tracker Mobile App",
+        "description": "Cross-platform mobile app with daily study streak tracking, local SQLite/storage persistence, and reminder notifications.",
+        "difficulty": "Beginner",
+        "technologies": ["React Native", "TypeScript", "SQL", "Git"],
+        "required_skills": ["React Native", "JavaScript", "TypeScript"],
+        "learning_outcomes": ["Mobile stack & tab navigation", "Local device persistence", "Responsive flexbox layouts"],
+        "implementation_milestones": ["Set up navigation screens", "Persist tasks locally", "Add streak counter", "Test on Android/iOS simulator"]
+      }
+    ],
+    "intermediate_projects": [
+      {
+        "title": "Offline-First Expense & Receipt Companion",
+        "description": "Mobile app that queues expenses offline in SQLite and syncs automatically with a FastAPI/Node REST backend when online.",
+        "difficulty": "Intermediate",
+        "technologies": ["React Native", "TypeScript", "APIs", "SQL"],
+        "required_skills": ["React Native", "TypeScript", "APIs", "SQL"],
+        "learning_outcomes": ["Offline-first sync queues", "Token refresh handling", "Form validation UX"],
+        "implementation_milestones": ["Build SQLite offline store", "Implement API sync queue", "Add JWT login screen", "Handle network error states"]
+      }
+    ],
+    "advanced_projects": [
+      {
+        "title": "Real-Time Transit / Campus Shuttle Tracker",
+        "description": "Mobile client consuming live location updates, caching route maps, and supporting push alerts with clean battery-conscious polling.",
+        "difficulty": "Advanced",
+        "technologies": ["React Native", "TypeScript", "APIs", "Git"],
+        "required_skills": ["React Native", "JavaScript", "TypeScript", "APIs"],
+        "learning_outcomes": ["Live telemetry updates", "Background lifecycle handling", "Performance optimization"],
+        "implementation_milestones": ["Integrate route API", "Build live map/list view", "Optimize re-renders", "Write integration tests"]
+      }
+    ],
+    "suggested_portfolio_projects": [
+      {"title": "Campus Habit & Study Tracker Mobile App", "description": "Cross-platform mobile app with local persistence and streak tracking.", "skills_covered": ["React Native", "TypeScript", "SQL", "Git"], "difficulty": "Beginner"},
+      {"title": "Offline-First Expense & Receipt Companion", "description": "Mobile app with SQLite offline queue and REST API sync.", "skills_covered": ["React Native", "TypeScript", "APIs", "SQL"], "difficulty": "Intermediate"}
+    ],
+    "learning_resources": [
+      {"skill": "React Native", "title": "React Native Official Docs", "provider": "React Native", "url": "https://react.dev/learn", "search_query": "React Native official getting started navigation", "resource_type": "Official Docs"},
+      {"skill": "JavaScript", "title": "MDN JavaScript Guide", "provider": "MDN", "url": "https://developer.mozilla.org/en-US/docs/Learn", "search_query": "MDN JavaScript async promises mobile API", "resource_type": "Official Docs"}
+    ]
+  }
+]
