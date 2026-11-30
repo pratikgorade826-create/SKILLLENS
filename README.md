@@ -4,6 +4,8 @@
 
 SkillLens is an AI-powered Career Intelligence & Development Platform built for engineering students, computer science undergraduates, fresh graduates, and beginners exploring technology careers.
 
+- **Live Deployment (Netlify):** [https://deluxe-queijadas-50ac42.netlify.app](https://deluxe-queijadas-50ac42.netlify.app)
+
 ---
 
 ## Problem Statement
@@ -191,17 +193,19 @@ Base URL: `/api/v1`
 
 ---
 
-## Deployment Instructions (Vercel + Render)
+## Deployment Instructions (Netlify + Render)
+
+- **Live Frontend URL:** [https://deluxe-queijadas-50ac42.netlify.app](https://deluxe-queijadas-50ac42.netlify.app)
 
 1. **Backend (Render):**
    - Root Directory: `backend`
    - Build Command: `pip install -r requirements.txt`
    - Start Command: `uvicorn app.main:app --host 0.0.0.0 --port $PORT`
-   - Environment Variables: `SQLITE_DB_PATH=/var/data/skilllens.db` (attach a Render Persistent Disk mounted at `/var/data`), `JWT_SECRET_KEY`, `GEMINI_API_KEY`, `CORS_ORIGINS=https://your-app.vercel.app`
-2. **Frontend (Vercel):**
-   - Root Directory: `frontend`
+   - Environment Variables: `SQLITE_DB_PATH=/var/data/skilllens.db` (attach a Render Persistent Disk mounted at `/var/data`), `JWT_SECRET_KEY`, `GEMINI_API_KEY`, `CORS_ORIGINS=https://deluxe-queijadas-50ac42.netlify.app`
+2. **Frontend (Netlify):**
+   - Base Directory: `frontend`
    - Build Command: `npm run build`
-   - Output Directory: `dist`
+   - Publish Directory: `dist` (with `frontend/public/_redirects` containing `/*  /index.html  200`)
    - Environment Variables: `VITE_API_BASE_URL=https://your-render-api.onrender.com`
 
 ---
